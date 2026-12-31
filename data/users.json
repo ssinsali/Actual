@@ -165,6 +165,17 @@
         "trend"
       ],
       "data_edit": false
+    },
+    "brlee": {
+      "password_hash": "pbkdf2_sha256$260000$7e918715dee621a82831a3df0f4f789c$7d4ad39d60b57fb7df030612e77316fcd5fca02f80b7532510b35101316e808f",
+      "display_name": "이보람",
+      "role": "user",
+      "pages": [
+        "campus",
+        "summary",
+        "trend"
+      ],
+      "data_edit": false
     }
   }
 }
